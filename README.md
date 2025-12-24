@@ -356,4 +356,4 @@ apt-get install rsync mysql-client postgresql-client mailutils
 
 **版本**: 1.0.0
 **最后更新**: 2025-12-24
-**作者**: SysMaintain-Toolbox
+**作者**: sushengaichitaozi
